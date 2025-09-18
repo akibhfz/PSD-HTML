@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'Gentium Book Basic';
+    src: url('GentiumBookBasic-Bold.eot');
+    src: url('GentiumBookBasic-Bold.eot?#iefix') format('embedded-opentype'),
+        url('GentiumBookBasic-Bold.woff2') format('woff2'),
+        url('GentiumBookBasic-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gentium Book Basic';
+    src: url('GentiumBookBasic-BoldItalic.eot');
+    src: url('GentiumBookBasic-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('GentiumBookBasic-BoldItalic.woff2') format('woff2'),
+        url('GentiumBookBasic-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gentium Book Basic';
+    src: url('GentiumBookBasic.eot');
+    src: url('GentiumBookBasic.eot?#iefix') format('embedded-opentype'),
+        url('GentiumBookBasic.woff2') format('woff2'),
+        url('GentiumBookBasic.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

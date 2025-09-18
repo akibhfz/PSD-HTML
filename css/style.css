@@ -1,0 +1,729 @@
+:root {
+    --bs-red: #ff6868;
+    --bs-white: #fff;
+    --bs-gray: #4a515b;
+    --bs-dark: #373f49;
+    --bs-service: #3a424c;
+    --bs-border-color: #4a515b;
+    --bs-main-font: 'Open Sans Condensed', sans-serif;
+    --bs-defult-font: 'Gentium Book Basic', serif;
+    --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+}
+
+/* ====================================== */
+/* NAVBAR LINK  */
+/* ====================================== */
+.navbar-brand img {
+    background: transparent;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-top: 3px solid #dc3545;
+}
+
+.sticky {
+    background-color: #39424B !important;
+}
+
+.nav-link.active {
+    color: var(--bs-red) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.navbar .nav-link {
+    color: var(--bs-white) !important;
+    padding: 10px 15px;
+    transition: color 0.3s ease;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: var(--bs-main-font);
+    letter-spacing: .5px;
+    text-align: center;
+}
+
+.navbar .nav-link:hover {
+    color: var(--bs-red) !important;
+}
+
+.text-bg-dark {
+    opacity: .9 !important;
+}
+
+/* ========================================== */
+/* SLIDER SECTION  */
+/* ========================================== */
+.slider_area {
+    background-color: #4a515b;
+}
+
+.slider_caption {
+    position: absolute;
+    top: 35%;
+    width: 100%;
+    max-width: 1320px;
+    left: 50%;
+    padding: 0 12px;
+    transform: translate(-50%);
+
+}
+
+.height {
+    min-height: 560px !important;
+}
+
+
+
+.form-control input:active {
+    background-color: var(--bs-gray);
+    border: var(--bs-border-width) solid var() !important;
+
+}
+
+.form-control {
+    color: #a2a2a2 !important;
+    background: var(--bs-gray) !important
+}
+
+.form-control::placeholder {
+    color: #a2a2a2;
+    /* Sets the placeholder text color to red */
+}
+
+.form-control:visited {
+    background: var(--bs-gray);
+}
+
+h1 {
+    font-size: 52px;
+    font-weight: 700;
+    font-family: var(--bs-main-font);
+    /** Text Gradient Example */
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/** Text Gradient Example */
+/* h1 {
+ color: #716d27; 
+ background-image: linear-gradient(45deg, #716d27 , #5ddd75 50%, #b80810 100%); 
+ background-clip: text; 
+ -webkit-background-clip: text; 
+ -webkit-text-fill-color: transparent; 
+} */
+
+.carousel-item p {
+    font-size: 14px;
+    font-family: var(--bs-defult-font);
+    font-weight: 100;
+    color: var(--bs-white);
+}
+
+.btn {
+    background-color: var(--bs-red) !important;
+    color: var(--bs-white);
+}
+
+.slider-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+    width: 3% !important;
+}
+
+.fontawosome {
+    font-size: 20px;
+}
+
+.fa-facebook-f,
+.fa-linkedin-in {
+    color: #FF6969;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: 1px;
+    border-style: solid;
+    /* border-image: linear-gradient(180deg, #FF6969, #A8585D 100%) 1; */
+    padding: 9px;
+    width: 36px;
+    border-radius: 50%;
+}
+
+.slider_area .fa-facebook-f {
+    width: 41px;
+}
+
+.slider_area .fa-linkedin-in {
+    width: 40px;
+    height: 39px;
+}
+
+.fa-linkedin-in {
+    margin-left: 10px;
+}
+
+.fontawosome .fa-twitter {
+    color: #373f49;
+    padding: 12px;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    border-image: linear-gradient(180deg, #FF6969, #A8585D 100%) 1;
+    border-radius: 50%;
+    width: 42px;
+    height: 41px;
+    margin-left: 10px;
+}
+
+/* ===================================== */
+/* SERVICE SECTION  */
+/* ===================================== */
+
+.services_area {
+    text-align: center;
+}
+
+.services_area h2 {
+    color: var(--bs-service);
+    font-family: var(--bs-main-font);
+    font-weight: lighter;
+    font-size: 38px;
+}
+
+.service_img img {
+    max-width: 100%;
+    width: 69%;
+}
+
+.section1 h2 {
+    font-size: 24px;
+    font-family: var(--bs-main-font);
+    font-weight: 500;
+}
+
+.section1 p {
+    font-size: 14px;
+    font-family: var(--bs-defult-font);
+}
+
+.width {
+    width: 62px;
+}
+
+.width1 {
+    width: 80px;
+    margin-right: 7px;
+}
+
+.width2 {
+    width: 60px;
+}
+
+/* ===================================== */
+/* SKILL SECTION  */
+/* ===================================== */
+.skill_section {
+    background-image: url("../img/skill.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 480px;
+    width: 100%;
+}
+
+.skill-img img {
+    width: 54%;
+    margin-top: 66px;
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.card-title {
+    font-size: 32px;
+    font-family: var(--bs-main-font);
+    font-weight: 600;
+    color: #FF6969;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+span p {
+    font-size: 24px;
+    font-family: var(--bs-main-font);
+    font-weight: 500;
+    color: var(--bs-white);
+    margin-top: -7px;
+    margin-bottom: 15px;
+}
+
+.card-text p {
+    font-size: 14px;
+    color: var(--bs-white);
+    font-family: var(--bs-defult-font);
+}
+
+.icon .fa-facebook-f,
+.icon .fa-linkedin-in {
+    width: 37px;
+}
+
+.icon .fa-twitter {
+    color: #373f49;
+    padding: 8px;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    border-image: linear-gradient(180deg, #FF6969, #A8585D 100%) 1;
+    width: 39px;
+    height: 38px;
+    border-radius: 50%;
+    padding-top: 12px;
+    margin-left: 10px;
+}
+
+.skill h5 {
+    font-size: 18px;
+    font-family: var(--bs-main-font);
+    font-weight: 600;
+    color: var(--bs-white);
+    margin-bottom: 13px;
+}
+
+.skill .text-color {
+    color: var(--bs-red);
+}
+
+.progress,
+.progress-stacked {
+    --bs-progress-height: 5px;
+    --bs-progress-border-radius: 2px !important;
+}
+
+.text-bg-danger {
+    background-image: linear-gradient(250deg, #e96363, var(--bs-gray) 80%) !important;
+}
+
+/* ============================ */
+/* DEVELOP SECTION  */
+/* ============================ */
+
+.develop {
+    background-image: url(../img/section2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+    width: 100%;
+    margin-top: 80px;
+}
+
+.develop-item {
+    margin-left: 50px;
+}
+
+.develop-item h2 {
+    font-size: 32px;
+    font-family: var(--bs-main-font);
+    font-weight: 600;
+    background-image: linear-gradient(180deg, #FF6969, #cba5a7 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.develop-item p {
+    font-size: 14px;
+    font-family: var(--bs-defult-font);
+    color: #99a0a8;
+}
+
+.develop-item .btn {
+    padding: 12px 24px !important;
+    font-size: 12px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+}
+
+/* ================================ */
+/* PORTFOLIO SECTION  */
+/* =============================== */
+.portfolio-section h2 {
+    font-size: 38px;
+    font-family: var(--bs-main-font);
+    font-weight: lighter;
+    color: var(--bs-service);
+}
+
+.portfolio-button .btn {
+    font-size: 16px;
+    font-family: var(--bs-main-font);
+    font-weight: 500;
+    padding: 5px 16px !important;
+    color: #99a0a8;
+    background-color: var(--bs-white) !important;
+}
+
+.portfolio-button .btn:hover {
+    border: 1px solid #FF6969;
+    color: #FF6969;
+}
+
+.portfolio-button .btn:active {
+    border: 1px solid #FF6969;
+    color: #FF6969;
+}
+
+.btn.mixitup-control-active {
+    background: var(--bs-red) !important;
+    color: var(--bs-white);
+}
+
+.btn.mixitup-control-active:hover {
+    color: var(--bs-white);
+}
+
+.portfolio1,
+.portfolio2,
+.row {
+    --bs-gutter-x: 0rem !important;
+}
+
+.portfolio2 {
+    margin-top: -2px !important;
+}
+
+.portfolio3 {
+    background-image: url(../img/portfolio.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100px;
+    width: 100%;
+    margin-top: -2px !important;
+}
+
+.portfolio3 .top {
+    margin-top: 31px;
+}
+
+/* ===================== */
+/* BLOG SECTION  */
+/* ===================== */
+
+.blog-section h2 {
+    font-size: 38px;
+    font-family: var(--bs-main-font);
+    font-weight: lighter;
+    color: var(--bs-service);
+}
+
+.blog img {
+    width: 218px;
+    height: 218px;
+    border-radius: 5px;
+}
+
+.blog-body {
+
+    min-height: auto;
+}
+
+.blog-section .card-title {
+    font-size: 32px;
+    font-family: var(--bs-main-font);
+    font-weight: 600;
+    background-image: linear-gradient(180deg, #FF6969, #cba5a7 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.blog-titl {
+    font-size: 32px;
+    font-family: var(--bs-main-font);
+    font-weight: 600;
+    color: #3a424c;
+}
+
+.blog-body span p {
+    font-size: 14px;
+    font-family: var(--bs-main-font);
+    font-weight: bold;
+    color: #dddddd;
+}
+
+.card-text {
+    color: #99a0a8;
+    font-size: 14px;
+    font-family: var(--bs-defult-font);
+    font-weight: 400;
+}
+
+.blog-btn {
+    padding: 12px 24px;
+    margin-bottom: 60px;
+    font-size: 16px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+}
+
+.blog-btn:hover {
+    color: var(--bs-white);
+    cursor: pointer !important;
+}
+
+.blog-btn:active {
+    color: var(--bs-white) !important;
+}
+
+/* ======================================= */
+/* SUBSCRIBS SECTION  */
+/* ======================================= */
+
+.subscribs-section {
+    background-image: url(../img/subs.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 365px;
+    width: 100%;
+}
+
+.subscribs-text {
+    margin-top: 95px;
+}
+
+.subscribs-text h2 {
+    font-size: 32px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+    background-image: linear-gradient(180deg, #fd5858, #A8585D 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subscribs-text p {
+    font-size: 14px;
+    font-family: var(--bs-defult-font);
+    font-weight: 400;
+    color: #dddddd;
+}
+
+.submit {
+    padding: 8px 16px;
+    font-size: 12px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+}
+
+/* =============================== */
+/* PRICING SECTION  */
+/* =============================== */
+
+.pricing-section h2 {
+    font-size: 38px;
+    font-family: var(--bs-main-font);
+    font-weight: lighter;
+    color: var(--bs-service);
+}
+
+.card-header {
+    background-image: url(../img/spent.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.basic h5 {
+    font-size: 28px;
+    font-family: var(--bs-main-font);
+    font-weight: 800;
+    background-image: linear-gradient(180deg, #fd5858, #A8585D 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2px !important;
+}
+
+.basic p {
+    font-size: 12px;
+    font-family: var(--bs-main-font);
+    font-weight: 500;
+    color: #717a84;
+}
+
+.basic .basic-number h3 {
+    font-size: 32px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+    color: var(--bs-red);
+}
+
+.basic-number span {
+    font-size: 24px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+    margin-left: -5px;
+}
+
+.card-text img {
+    width: 18px !important;
+}
+
+.owl-theme .owl-dots .owl-dot.active:hover span {
+    background: #fd5858 !important;
+}
+
+.owl-theme .owl-dots .owl-dot.active span {
+    background: #fd5858;
+}
+
+
+/* =============================================== */
+/* SPENT SECTION  */
+/* =============================================== */
+
+.spent-section {
+    background-image: url(../img/spent.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 260px;
+}
+
+.spent-section h2 {
+    font-size: 38px;
+    font-family: var(--bs-main-font);
+    font-weight: 300;
+    color: var(--bs-white);
+
+}
+
+.spent-section p {
+    font-size: 17px;
+    font-family: var(--bs-defult-font);
+    color: var(--bs-white);
+}
+
+.spent-section p span {
+    color: #99a0a8;
+}
+
+.spent-section .fa-twitter {
+    color: #373f49;
+    padding: 8px;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    border-image: linear-gradient(180deg, #FF6969, #A8585D 100%) 1;
+    border-radius: 50%;
+    width: 34px;
+    margin-left: 0;
+}
+
+/* ========================================= */
+/* CONTACT SECTION  */
+/* ========================================= */
+
+.contact-section h2 {
+    font-size: 38px;
+    font-family: var(--bs-main-font);
+    font-weight: 400;
+    color: var(--bs-service);
+}
+
+.contact-section .row {
+    --bs-gutter-x: 1.5rem !important;
+}
+
+.contact-section input[type="text"],
+.contact-section input[type="email"] {
+    background-color: #e0eef7 !important;
+    border: #f5f7f9;
+    font-size: 12px !important;
+    font-family: var(--bs-main-font) !important;
+    font-weight: 700 !important;
+}
+
+.contact-section textarea {
+    background-color: #e0eef7 !important;
+    border: #f5f7f9 !important;
+    font-size: 12px !important;
+    font-family: var(--bs-main-font) !important;
+    font-weight: 700 !important;
+}
+
+.contact-section::placeholder {
+
+    color: #a2a2a2 !important;
+}
+
+.contact-btn {
+    padding: 8px 18px;
+    font-family: var(--bs-main-font);
+    font-weight: 700;
+}
+
+/* ========================= */
+/* FOOTER SECTION  */
+/* ========================= */
+
+.footer-section {
+    background-image: url(../img/footer.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 150px;
+}
+
+hr {
+    width: 105%;
+    color: #717A84;
+    margin-top: 8px;
+    margin-bottom: 2px;
+}
+
+.footer-section p {
+    font-size: 12px;
+    font-family: var(--bs-defult-font);
+    color: var(--bs-red);
+}
+
+.footer-section p span {
+    color: #99a0a8;
+}
+
+.footer-icons .fa-twitter {
+    color: #FF6969;
+    background-image: linear-gradient(180deg, #FF6969, #A8585D 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border: 1px;
+    border-style: solid;
+    /* border-image: linear-gradient(180deg, #FF6969, #A8585D 100%) 1; */
+    padding: 9px;
+    width: 36px;
+    border-radius: 50%;
+}
+
+.footer-section.footer-icons .fa-linkedin-in,
+.fa-facebook-f {
+    width: 36px;
+}
+
+.footer-section .fa-twitter {
+    margin-left: 5px;
+}
+
+.footer-section .fa-linkedin-in {
+    margin-left: 5px;
+}
